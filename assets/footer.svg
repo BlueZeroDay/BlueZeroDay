@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="170" viewBox="0 0 1200 170" role="img" aria-label="end of transmission">
+<defs>
+  <linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="#030603"/><stop offset=".15" stop-color="#030603" stop-opacity="0"/><stop offset=".85" stop-color="#030603" stop-opacity="0"/><stop offset="1" stop-color="#030603"/></linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <clipPath id="c"><rect width="1200" height="170" rx="14"/></clipPath>
+</defs>
+<style>
+  text { font-family: 'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'Courier New',monospace; }
+  .ekg { animation: slide 3s linear infinite; }
+  @keyframes slide { from { transform: translateX(0); } to { transform: translateX(-260px); } }
+  .blink { animation: blink 1s steps(1) infinite; }
+  @keyframes blink { 50% { opacity: 0; } }
+</style>
+<g clip-path="url(#c)">
+  <rect width="1200" height="170" fill="#030603"/>
+  <path class="ekg" d="M0 70 l60 0 l10 -8 l10 8 l20 0 l8 -50 l10 90 l10 -55 l7 15 l25 0 l15 -10 l15 10 l70 0 l60 0 l10 -8 l10 8 l20 0 l8 -50 l10 90 l10 -55 l7 15 l25 0 l15 -10 l15 10 l70 0 l60 0 l10 -8 l10 8 l20 0 l8 -50 l10 90 l10 -55 l7 15 l25 0 l15 -10 l15 10 l70 0 l60 0 l10 -8 l10 8 l20 0 l8 -50 l10 90 l10 -55 l7 15 l25 0 l15 -10 l15 10 l70 0 l60 0 l10 -8 l10 8 l20 0 l8 -50 l10 90 l10 -55 l7 15 l25 0 l15 -10 l15 10 l70 0 l60 0 l10 -8 l10 8 l20 0 l8 -50 l10 90 l10 -55 l7 15 l25 0 l15 -10 l15 10 l70 0 l60 0 l10 -8 l10 8 l20 0 l8 -50 l10 90 l10 -55 l7 15 l25 0 l15 -10 l15 10 l70 0" fill="none" stroke="#00ff41" stroke-width="2.5" filter="url(#glow)"/>
+  <rect width="1200" height="170" fill="url(#fade)"/>
+  <text x="600.0" y="135" text-anchor="middle" font-size="16" fill="#00ff41" letter-spacing="8">END OF TRANSMISSION<tspan class="blink"> _</tspan></text>
+  <text x="600.0" y="156" text-anchor="middle" font-size="11" fill="#00ff41" fill-opacity=".45" letter-spacing="4">CONNECTION CLOSED · NO TRACES LEFT · exit 0</text>
+</g>
+<rect x="1" y="1" width="1198" height="168" rx="14" fill="none" stroke="#00ff41" stroke-opacity=".3"/>
+</svg>
