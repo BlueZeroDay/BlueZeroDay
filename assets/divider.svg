@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="24" viewBox="0 0 1000 24" role="img" aria-label="divider">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#00ff41" stop-opacity="0"/><stop offset=".5" stop-color="#00ff41"/><stop offset="1" stop-color="#00ff41" stop-opacity="0"/></linearGradient></defs>
+<style>.r{animation:r 2.8s ease-in-out infinite alternate}@keyframes r{from{transform:translateX(-200px)}to{transform:translateX(800px)}}</style>
+<line x1="0" y1="12" x2="1000" y2="12" stroke="#00ff41" stroke-opacity=".18" stroke-dasharray="2 6"/>
+<rect class="r" x="0" y="11" width="400" height="2" fill="url(#g)"/>
+<circle cx="500.0" cy="12" r="3" fill="#00ff41"><animate attributeName="r" values="2;5;2" dur="1.6s" repeatCount="indefinite"/></circle>
+</svg>

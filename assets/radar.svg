@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="520" viewBox="0 0 640 520" role="img" aria-label="skill radar">
+<defs>
+  <radialGradient id="bg" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#062a0c"/><stop offset="1" stop-color="#030603"/></radialGradient>
+  <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00ff41" stop-opacity="0"/><stop offset="1" stop-color="#00ff41" stop-opacity=".45"/></linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<style>
+  text { font-family: 'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'Courier New',monospace; }
+  .lbl { font-size: 12px; fill: #00ff41; letter-spacing: 1.5px; font-weight: 700; }
+  .val { font-size: 11px; fill: #9ad9a4; font-weight: 400; }
+  .dot { animation: ping 2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+  @keyframes ping { 50% { transform: scale(1.8); opacity: .4; } }
+</style>
+<rect x="1" y="1" width="638" height="518" rx="16" fill="url(#bg)" stroke="#00ff41" stroke-opacity=".35"/>
+<polygon points="320.0,218.8 352.3,234.3 360.2,269.2 337.9,297.2 302.1,297.2 279.8,269.2 287.7,234.3" fill="none" stroke="#00ff41" stroke-opacity="0.18"/><polygon points="320.0,177.5 384.5,208.6 400.4,278.4 355.8,334.3 284.2,334.3 239.6,278.4 255.5,208.6" fill="none" stroke="#00ff41" stroke-opacity="0.24"/><polygon points="320.0,136.2 416.8,182.8 440.6,287.5 373.7,371.5 266.3,371.5 199.4,287.5 223.2,182.8" fill="none" stroke="#00ff41" stroke-opacity="0.30"/><polygon points="320.0,95.0 449.0,157.1 480.9,296.7 391.6,408.7 248.4,408.7 159.1,296.7 191.0,157.1" fill="none" stroke="#00ff41" stroke-opacity="0.36"/><line x1="320.0" y1="260.0" x2="320.0" y2="95.0" stroke="#00ff41" stroke-opacity=".2"/><line x1="320.0" y1="260.0" x2="449.0" y2="157.1" stroke="#00ff41" stroke-opacity=".2"/><line x1="320.0" y1="260.0" x2="480.9" y2="296.7" stroke="#00ff41" stroke-opacity=".2"/><line x1="320.0" y1="260.0" x2="391.6" y2="408.7" stroke="#00ff41" stroke-opacity=".2"/><line x1="320.0" y1="260.0" x2="248.4" y2="408.7" stroke="#00ff41" stroke-opacity=".2"/><line x1="320.0" y1="260.0" x2="159.1" y2="296.7" stroke="#00ff41" stroke-opacity=".2"/><line x1="320.0" y1="260.0" x2="191.0" y2="157.1" stroke="#00ff41" stroke-opacity=".2"/>
+<g>
+  <path d="M320.0 260.0 L485.0 260.0 A165 165 0 0 0 464.8 180.9 Z" fill="url(#beam)" opacity=".7"/>
+  <animateTransform attributeName="transform" type="rotate" from="0 320.0 260.0" to="360 320.0 260.0" dur="4s" repeatCount="indefinite"/>
+</g>
+<polygon points="320.0,260.0 320.0,260.0 320.0,260.0 320.0,260.0 320.0,260.0 320.0,260.0 320.0,260.0" fill="#00ff41" fill-opacity=".18" stroke="#00ff41" stroke-width="2" filter="url(#glow)">
+  <animate attributeName="points" values="320.0,260.0 320.0,260.0 320.0,260.0 320.0,260.0 320.0,260.0 320.0,260.0 320.0,260.0;320.0,104.9 436.1,167.4 460.0,291.9 377.3,378.9 269.9,364.1 199.4,287.5 249.0,203.4;320.0,104.9 436.1,167.4 460.0,291.9 377.3,378.9 269.9,364.1 199.4,287.5 249.0,203.4" keyTimes="0;.25;1" dur="8s" repeatCount="indefinite" calcMode="spline" keySplines=".2 .8 .2 1;0 0 1 1"/>
+</polygon>
+<circle cx="320.0" cy="104.9" r="4" fill="#00ff41" class="dot" style="animation-delay:0.00s"/><circle cx="436.1" cy="167.4" r="4" fill="#00ff41" class="dot" style="animation-delay:0.25s"/><circle cx="460.0" cy="291.9" r="4" fill="#00ff41" class="dot" style="animation-delay:0.50s"/><circle cx="377.3" cy="378.9" r="4" fill="#00ff41" class="dot" style="animation-delay:0.75s"/><circle cx="269.9" cy="364.1" r="4" fill="#00ff41" class="dot" style="animation-delay:1.00s"/><circle cx="199.4" cy="287.5" r="4" fill="#00ff41" class="dot" style="animation-delay:1.25s"/><circle cx="249.0" cy="203.4" r="4" fill="#00ff41" class="dot" style="animation-delay:1.50s"/>
+<text x="320.0" y="59.0" text-anchor="middle" class="lbl">WEB PENTEST<tspan x="320.0" dy="15" class="val">94%</tspan></text><text x="477.1" y="134.7" text-anchor="start" class="lbl">OSINT / RECON<tspan x="477.1" dy="15" class="val">90%</tspan></text><text x="516.0" y="304.7" text-anchor="start" class="lbl">PYTHON<tspan x="516.0" dy="15" class="val">87%</tspan></text><text x="407.2" y="441.1" text-anchor="start" class="lbl">BASH<tspan x="407.2" dy="15" class="val">80%</tspan></text><text x="232.8" y="441.1" text-anchor="end" class="lbl">REVERSING<tspan x="232.8" dy="15" class="val">70%</tspan></text><text x="124.0" y="304.7" text-anchor="end" class="lbl">CTF / PWN<tspan x="124.0" dy="15" class="val">75%</tspan></text><text x="162.9" y="134.7" text-anchor="end" class="lbl">CRYPTO<tspan x="162.9" dy="15" class="val">55%</tspan></text>
+<text x="20" y="28" font-size="11" fill="#00ff41" fill-opacity=".6" letter-spacing="2">// THREAT SURFACE ANALYSIS</text>
+<text x="620" y="504" font-size="11" fill="#00ff41" fill-opacity=".6" letter-spacing="2" text-anchor="end">SCAN ●</text>
+</svg>
