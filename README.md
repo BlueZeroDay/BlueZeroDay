@@ -1,9 +1,11 @@
 <!--
 ╔══════════════════════════════════════════════════════════════════╗
-║  BLUEZERODAY // GITHUB PROFILE README // BUILD v3.0              ║
+║  BLUEZERODAY // GITHUB PROFILE README // BUILD v4.0              ║
 ║  CLASSIFICATION: OFFENSIVE SECURITY // AUTHORIZED OPS ONLY       ║
-║  "THE QUIETEST PERSON IN THE ROOM IS ALREADY INSIDE."            ║
-║  assets: ./assets/*.svg   ·   forge: python3 scripts/generate_assets.py
+║  zero third-party card services — every pixel is self-hosted:    ║
+║    static  → ./assets      (python3 scripts/generate_assets.py)  ║
+║    live    → branch output (python3 scripts/generate_stats.py,   ║
+║                             run by .github/workflows/profile-sync.yml)
 ╚══════════════════════════════════════════════════════════════════╝
 -->
 
@@ -11,12 +13,11 @@
 
 <img src="./assets/header.svg" width="100%" alt="BlueZeroDay — the quietest person in the room is already inside" />
 
-<br/>
+<br/><br/>
 
-<a href="https://github.com/BlueZeroDay"><img src="https://komarev.com/ghpvc.svg?username=BlueZeroDay&color=00FF41&style=for-the-badge&label=SIGNALS+INTERCEPTED&labelColor=0A0A0A" alt="visitors"/></a>
-<a href="https://github.com/BlueZeroDay?tab=followers"><img src="https://img.shields.io/github/followers/BlueZeroDay?label=OPERATIVES&style=for-the-badge&color=00FF41&labelColor=0A0A0A&logo=github&logoColor=00FF41" alt="followers"/></a>
-<a href="https://t.me/BlueZeroDay"><img src="https://img.shields.io/badge/SECURE_CHANNEL-OPEN-00FF41?style=for-the-badge&logo=telegram&logoColor=00FF41&labelColor=0A0A0A" alt="telegram"/></a>
-<img src="https://img.shields.io/badge/STATUS-HUNTING-00FF41?style=for-the-badge&logo=hackthebox&logoColor=00FF41&labelColor=0A0A0A" alt="status"/>
+<a href="https://github.com/BlueZeroDay?tab=followers"><img src="https://raw.githubusercontent.com/BlueZeroDay/BlueZeroDay/output/badge-followers.svg" height="32" alt="followers"/></a>&nbsp;
+<a href="https://t.me/BlueZeroDay"><img src="./assets/badge-channel.svg" height="32" alt="secure channel: open"/></a>&nbsp;
+<img src="./assets/badge-status.svg" height="32" alt="status: hunting"/>
 
 </div>
 
@@ -167,20 +168,7 @@ custom-python-exploitation-framework/
 </table>
 
 <div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,bash,c,linux,arch,docker,git,github,vscode,vim&theme=dark&perline=10" alt="stack"/>
-
-<br/><br/>
-
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-0A0A0A?style=for-the-badge&logo=burpsuite&logoColor=00FF41)
-![Metasploit](https://img.shields.io/badge/Metasploit-0A0A0A?style=for-the-badge&logo=metasploit&logoColor=00FF41)
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-0A0A0A?style=for-the-badge&logo=kalilinux&logoColor=00FF41)
-![Wireshark](https://img.shields.io/badge/Wireshark-0A0A0A?style=for-the-badge&logo=wireshark&logoColor=00FF41)
-![Ghidra](https://img.shields.io/badge/Ghidra-0A0A0A?style=for-the-badge&logo=ghidra&logoColor=00FF41)
-![HackTheBox](https://img.shields.io/badge/Hack_The_Box-0A0A0A?style=for-the-badge&logo=hackthebox&logoColor=00FF41)
-![TryHackMe](https://img.shields.io/badge/TryHackMe-0A0A0A?style=for-the-badge&logo=tryhackme&logoColor=00FF41)
-![OWASP](https://img.shields.io/badge/OWASP-0A0A0A?style=for-the-badge&logo=owasp&logoColor=00FF41)
-
+<img src="./assets/stack.svg" width="100%" alt="loadout: Python, Bash, C, Linux, Kali, Arch, Docker, Git, Burp Suite, Metasploit, Wireshark, HackTheBox, TryHackMe, OWASP, GitHub, Vim" />
 </div>
 
 <div align="center"><img src="./assets/divider.svg" width="100%" alt="" /></div>
@@ -195,10 +183,10 @@ software-engineering   tnavista   espesial-topic   my-personal-project
 ```
 
 <div align="center">
-  <a href="https://github.com/BlueZeroDay/software-engineering"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin?username=BlueZeroDay&repo=software-engineering&bg_color=0a0a0a&border_color=00ff41&title_color=00ff41&text_color=9ad9a4&icon_color=00ff41&border_radius=10" alt="software-engineering" /></a>
-  <a href="https://github.com/BlueZeroDay/tnavista"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin?username=BlueZeroDay&repo=tnavista&bg_color=0a0a0a&border_color=00ff41&title_color=00ff41&text_color=9ad9a4&icon_color=00ff41&border_radius=10" alt="tnavista" /></a>
-  <a href="https://github.com/BlueZeroDay/espesial-topic"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin?username=BlueZeroDay&repo=espesial-topic&bg_color=0a0a0a&border_color=00ff41&title_color=00ff41&text_color=9ad9a4&icon_color=00ff41&border_radius=10" alt="espesial-topic" /></a>
-  <a href="https://github.com/BlueZeroDay/my-personal-project"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin?username=BlueZeroDay&repo=my-personal-project&bg_color=0a0a0a&border_color=00ff41&title_color=00ff41&text_color=9ad9a4&icon_color=00ff41&border_radius=10" alt="my-personal-project" /></a>
+  <a href="https://github.com/BlueZeroDay/software-engineering"><img width="49%" src="https://raw.githubusercontent.com/BlueZeroDay/BlueZeroDay/output/repo-software-engineering.svg" alt="software-engineering" /></a>
+  <a href="https://github.com/BlueZeroDay/tnavista"><img width="49%" src="https://raw.githubusercontent.com/BlueZeroDay/BlueZeroDay/output/repo-tnavista.svg" alt="tnavista" /></a>
+  <a href="https://github.com/BlueZeroDay/espesial-topic"><img width="49%" src="https://raw.githubusercontent.com/BlueZeroDay/BlueZeroDay/output/repo-espesial-topic.svg" alt="espesial-topic" /></a>
+  <a href="https://github.com/BlueZeroDay/my-personal-project"><img width="49%" src="https://raw.githubusercontent.com/BlueZeroDay/BlueZeroDay/output/repo-my-personal-project.svg" alt="my-personal-project" /></a>
 </div>
 
 <div align="center"><img src="./assets/divider.svg" width="100%" alt="" /></div>
@@ -208,28 +196,34 @@ software-engineering   tnavista   espesial-topic   my-personal-project
 
 ```bash
 ┌──(root㉿BlueZeroDay)-[~]
-└─# ./telemetry.sh --full
+└─# ./telemetry.sh --full --source=graphql
 [+] authenticating ............ OK
 [+] pulling contribution data . OK
-[+] rendering visualizations .. OK
-[✓] stream live.
+[+] rendering 3D skyline ...... OK
+[✓] stream live — resynced twice a day.
 ```
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=BlueZeroDay&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&bg_color=0a0a0a&border_color=00ff41&title_color=00ff41&icon_color=00ff41&text_color=9ad9a4&ring_color=00ff41&border_radius=10" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BlueZeroDay&layout=compact&langs_count=8&bg_color=0a0a0a&border_color=00ff41&title_color=00ff41&text_color=9ad9a4&border_radius=10" alt="Top Languages" />
+  <img width="100%" src="https://raw.githubusercontent.com/BlueZeroDay/BlueZeroDay/output/skyline.svg" alt="isometric 3D skyline of the last 12 months of contributions" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img width="80%" src="https://github-readme-streak-stats.demolab.com/?user=BlueZeroDay&background=0A0A0A&border=00FF41&ring=00FF41&fire=00FF41&currStreakNum=00FF41&sideNums=00FF41&currStreakLabel=9AD9A4&sideLabels=9AD9A4&dates=4A7A52&stroke=0B3D12&border_radius=10" alt="GitHub Streak" />
+  <img width="49%" src="https://raw.githubusercontent.com/BlueZeroDay/BlueZeroDay/output/stats.svg" alt="operator telemetry" />
+  <img width="49%" src="https://raw.githubusercontent.com/BlueZeroDay/BlueZeroDay/output/languages.svg" alt="language matrix" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=BlueZeroDay&bg_color=0a0a0a&color=9ad9a4&line=00ff41&point=ffffff&area=true&area_color=00ff41&hide_border=false&border_color=00ff41&radius=10&custom_title=%3E%20contribution%20telemetry%20%2F%2F%20last%2031%20days" alt="Activity Graph" />
+  <img width="100%" src="https://raw.githubusercontent.com/BlueZeroDay/BlueZeroDay/output/streak.svg" alt="streak monitor" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img width="100%" src="https://raw.githubusercontent.com/BlueZeroDay/BlueZeroDay/output/activity.svg" alt="contribution telemetry" />
 </div>
 
 <br/>
@@ -246,7 +240,7 @@ software-engineering   tnavista   espesial-topic   my-personal-project
 <br/>
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=BlueZeroDay&theme=matrix&no-frame=true&no-bg=true&margin-w=8&column=-1" alt="trophies"/>
+  <img width="100%" src="https://raw.githubusercontent.com/BlueZeroDay/BlueZeroDay/output/achievements.svg" alt="achievements unlocked" />
 </div>
 
 <div align="center"><img src="./assets/divider.svg" width="100%" alt="" /></div>
@@ -261,13 +255,13 @@ software-engineering   tnavista   espesial-topic   my-personal-project
 
 <div align="center">
 
-<a href="mailto:mhm.l.m.134713811355@gmail.com"><img src="https://img.shields.io/badge/ENCRYPTED_MAIL-0A0A0A?style=for-the-badge&logo=gmail&logoColor=00FF41" alt="email"/></a>
-<a href="https://t.me/BlueZeroDay"><img src="https://img.shields.io/badge/TELEGRAM-0A0A0A?style=for-the-badge&logo=telegram&logoColor=00FF41" alt="telegram"/></a>
-<a href="https://github.com/BlueZeroDay"><img src="https://img.shields.io/badge/GITHUB-0A0A0A?style=for-the-badge&logo=github&logoColor=00FF41" alt="github"/></a>
+<a href="mailto:mhm.l.m.134713811355@gmail.com"><img src="./assets/btn-email.svg" height="50" alt="email: mhm.l.m.134713811355@gmail.com"/></a>&nbsp;&nbsp;
+<a href="https://t.me/BlueZeroDay"><img src="./assets/btn-telegram.svg" height="50" alt="telegram"/></a>&nbsp;&nbsp;
+<a href="https://github.com/BlueZeroDay"><img src="./assets/btn-github.svg" height="50" alt="github"/></a>
 
 <br/><br/>
 
-<sub>🔐 &nbsp;Found a bug in one of my repos? Responsible disclosure is welcome — reach out through any channel above.</sub>
+<sub>Found a bug in one of my repos? Responsible disclosure is welcome — reach out through any channel above.</sub>
 
 <br/><br/>
 

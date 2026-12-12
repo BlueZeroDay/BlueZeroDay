@@ -1,0 +1,54 @@
+name: profile sync
+
+# Renders every live card of the profile (3D skyline, stats, languages,
+# streak, activity, achievements, repo cards, followers badge) plus the
+# contribution snake, and publishes them to the `output` branch.
+# Optional: add a classic PAT with `read:user` as secret METRICS_TOKEN to
+# include private contributions; otherwise the workflow token is used.
+
+on:
+  schedule:
+    - cron: "17 */12 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/generate_stats.py"
+      - ".github/workflows/profile-sync.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: render telemetry cards
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          METRICS_TOKEN: ${{ secrets.METRICS_TOKEN }}
+        run: python3 scripts/generate_stats.py --out dist
+
+      - name: render contribution snake
+        uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-contribution-grid-snake.svg?color_snake=#00ff41&color_dots=#e6ffe9,#9be9a8,#40c463,#30a14e,#216e39
+            dist/github-contribution-grid-snake-dark.svg?color_snake=#00ff41&color_dots=#0d140e,#0b3d12,#006d1f,#00b82e,#00ff41&color_background=#0a0a0a
+
+      - name: publish to output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+          commit_message: "chore(profile): resync telemetry"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

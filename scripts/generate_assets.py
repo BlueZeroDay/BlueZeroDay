@@ -19,6 +19,7 @@ OUT.mkdir(exist_ok=True)
 GREEN = "#00ff41"
 GREEN_2 = "#39ff14"
 DIM = "#0b3d12"
+MINT = "#9ad9a4"
 BG = "#030603"
 FONT = "'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'Courier New',monospace"
 
@@ -395,8 +396,107 @@ def footer():
     write("footer.svg", svg)
 
 
+# ------------------------------------------------------------ brand icons
+import json
+
+ICONS = json.loads((Path(__file__).with_name("icons.json")).read_text())["icons"]
+
+
+def logo(name, x, y, s, fill=GREEN):
+    # simple-icons paths live in a 24x24 box
+    return f'<path d="{ICONS[name]}" transform="translate({x},{y}) scale({s / 24})" fill="{fill}"/>'
+
+
+def stack():
+    rows = [
+        [("python", "Python"), ("gnubash", "Bash"), ("c", "C"), ("linux", "Linux"),
+         ("kalilinux", "Kali"), ("archlinux", "Arch"), ("docker", "Docker"), ("git", "Git")],
+        [("burpsuite", "Burp Suite"), ("metasploit", "Metasploit"), ("wireshark", "Wireshark"),
+         ("hackthebox", "HackTheBox"), ("tryhackme", "TryHackMe"), ("owasp", "OWASP"),
+         ("github", "GitHub"), ("vim", "Vim")],
+    ]
+    W, tw, th, gap = 1000, 112, 96, 10
+    H = 64 + len(rows) * (th + gap) + 14
+    n = len(rows[0])
+    x0 = (W - (n * tw + (n - 1) * gap)) / 2
+    tiles, k = [], 0
+    for r, row in enumerate(rows):
+        for c, (ic, label) in enumerate(row):
+            x, y = x0 + c * (tw + gap), 62 + r * (th + gap)
+            tiles.append(
+                f'<g class="tile" style="animation-delay:{k * .09:.2f}s,{k * .25:.2f}s">'
+                f'<rect x="{x:.1f}" y="{y}" width="{tw}" height="{th}" rx="10" fill="#061409" stroke="{GREEN}" stroke-opacity=".25"/>'
+                f'{logo(ic, x + tw / 2 - 17, y + 16, 34)}'
+                f'<text x="{x + tw / 2:.1f}" y="{y + th - 16}" text-anchor="middle" font-size="12" fill="{MINT}">{label}</text></g>'
+            )
+            k += 1
+    svg = f"""
+<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="tech stack">
+<style>
+  text {{ font-family: {FONT}; }}
+  .tile {{ animation: in .6s cubic-bezier(.2,.8,.2,1) both, lit 4s ease-in-out infinite; }}
+  @keyframes in {{ from {{ opacity: 0; transform: translateY(10px); }} }}
+  @keyframes lit {{ 0%,100% {{ opacity: 1; }} 8% {{ opacity: .55; }} 16% {{ opacity: 1; }} }}
+</style>
+<rect x=".5" y=".5" width="{W-1}" height="{H-1}" rx="12" fill="{BG}" stroke="{GREEN}" stroke-opacity=".35"/>
+<text x="26" y="36" font-size="13" letter-spacing="3" font-weight="700" fill="{GREEN}">▌ LOADOUT</text>
+<text x="{W-26}" y="36" font-size="11" letter-spacing="2" fill="#4a7a52" text-anchor="end">{sum(map(len, rows))} modules armed</text>
+{''.join(tiles)}
+</svg>
+"""
+    write("stack.svg", svg)
+
+
+def buttons():
+    items = [
+        ("btn-email", "gmail", "ENCRYPTED MAIL"),
+        ("btn-telegram", "telegram", "TELEGRAM"),
+        ("btn-github", "github", "GITHUB"),
+    ]
+    for fname, ic, label in items:
+        W, H = 30 + 24 + 12 + len(label) * 10.2 + 26, 50
+        svg = f"""
+<svg xmlns="http://www.w3.org/2000/svg" width="{W:.0f}" height="{H}" viewBox="0 0 {W:.0f} {H}" role="img" aria-label="{label}">
+<defs><linearGradient id="b" x1="0" x2="1"><stop offset="0" stop-color="{GREEN}" stop-opacity="0"/><stop offset=".5" stop-color="{GREEN}" stop-opacity=".5"/><stop offset="1" stop-color="{GREEN}" stop-opacity="0"/></linearGradient>
+<clipPath id="c"><rect width="{W:.0f}" height="{H}" rx="8"/></clipPath></defs>
+<style>text {{ font-family: {FONT}; }} .sh {{ animation: sh 3.5s ease-in-out infinite; }} @keyframes sh {{ from {{ transform: translateX(-120px); }} to {{ transform: translateX({W + 40:.0f}px); }} }}</style>
+<g clip-path="url(#c)">
+<rect width="{W:.0f}" height="{H}" fill="{BG}"/>
+<rect class="sh" x="0" y="0" width="80" height="{H}" fill="url(#b)" opacity=".35"/>
+</g>
+<rect x=".75" y=".75" width="{W - 1.5:.0f}" height="{H - 1.5}" rx="8" fill="none" stroke="{GREEN}" stroke-opacity=".6" stroke-width="1.5"/>
+{logo(ic, 22, 13, 24)}
+<text x="58" y="31" font-size="15" font-weight="700" letter-spacing="2" fill="{GREEN}">{label}</text>
+</svg>
+"""
+        write(f"{fname}.svg", svg)
+
+
+def badges():
+    for fname, key, val, pulse in [("badge-channel", "SECURE CHANNEL", "OPEN", False),
+                                   ("badge-status", "STATUS", "HUNTING", True)]:
+        kw, vw = len(key) * 8.4 + 44, len(val) * 8.4 + 28
+        W, H = kw + vw, 32
+        dot = (f'<circle cx="16" cy="16" r="4" fill="{GREEN}"><animate attributeName="opacity" values="1;.2;1" dur="1.4s" repeatCount="indefinite"/></circle>'
+               if pulse else f'<circle cx="16" cy="16" r="4" fill="none" stroke="{GREEN}" stroke-width="1.5"/>')
+        svg = f"""
+<svg xmlns="http://www.w3.org/2000/svg" width="{W:.0f}" height="{H}" viewBox="0 0 {W:.0f} {H}" role="img" aria-label="{key}: {val}">
+<style>text {{ font-family: {FONT}; font-size: 12px; font-weight: 700; letter-spacing: 1.5px; }}</style>
+<rect width="{W:.0f}" height="{H}" rx="6" fill="{BG}" stroke="{GREEN}" stroke-opacity=".5"/>
+<path d="M{kw:.1f} 0H{W - 6:.1f}a6 6 0 0 1 6 6v20a6 6 0 0 1-6 6H{kw:.1f}z" fill="{GREEN}"/>
+{dot}
+<text x="30" y="20.5" fill="{GREEN}">{key}</text>
+<text x="{kw + vw / 2:.1f}" y="20.5" fill="{BG}" text-anchor="middle">{val}</text>
+</svg>
+"""
+        write(f"{fname}.svg", svg)
+
+
 if __name__ == "__main__":
     print("BlueZeroDay // forging assets")
+    stack()
+    buttons()
+    badges()
     header()
     terminal()
     radar()
