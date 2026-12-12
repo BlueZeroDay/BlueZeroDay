@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="181" height="32" viewBox="0 0 181 32" role="img" aria-label="STATUS: HUNTING">
+<style>text { font-family: 'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'Courier New',monospace; font-size: 12px; font-weight: 700; letter-spacing: 1.5px; }</style>
+<rect width="181" height="32" rx="6" fill="#030603" stroke="#00ff41" stroke-opacity=".5"/>
+<path d="M94.4 0H175.2a6 6 0 0 1 6 6v20a6 6 0 0 1-6 6H94.4z" fill="#00ff41"/>
+<circle cx="16" cy="16" r="4" fill="#00ff41"><animate attributeName="opacity" values="1;.2;1" dur="1.4s" repeatCount="indefinite"/></circle>
+<text x="30" y="20.5" fill="#00ff41">STATUS</text>
+<text x="137.8" y="20.5" fill="#030603" text-anchor="middle">HUNTING</text>
+</svg>

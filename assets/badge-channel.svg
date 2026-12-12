@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="223" height="32" viewBox="0 0 223 32" role="img" aria-label="SECURE CHANNEL: OPEN">
+<style>text { font-family: 'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'Courier New',monospace; font-size: 12px; font-weight: 700; letter-spacing: 1.5px; }</style>
+<rect width="223" height="32" rx="6" fill="#030603" stroke="#00ff41" stroke-opacity=".5"/>
+<path d="M161.6 0H217.2a6 6 0 0 1 6 6v20a6 6 0 0 1-6 6H161.6z" fill="#00ff41"/>
+<circle cx="16" cy="16" r="4" fill="none" stroke="#00ff41" stroke-width="1.5"/>
+<text x="30" y="20.5" fill="#00ff41">SECURE CHANNEL</text>
+<text x="192.4" y="20.5" fill="#030603" text-anchor="middle">OPEN</text>
+</svg>
